@@ -11,6 +11,22 @@
     void <init>();
 }
 
+# Keep crDroid fragments, which are used by reflection from top-level XML.
+-keep public class com.crdroid.settings*.** extends androidx.fragment.app.Fragment {
+    void <init>();
+}
+
+# Keep crDroid preference classes that may be inflated from XML.
+-keepclasseswithmembers class com.crdroid.settings*.** {
+    public <init>(android.content.Context, android.util.AttributeSet);
+}
+-keepclasseswithmembers class com.crdroid.settings*.** {
+    public <init>(android.content.Context, android.util.AttributeSet, int);
+}
+-keepclasseswithmembers class com.crdroid.settings*.** {
+    public <init>(android.content.Context, android.util.AttributeSet, int, int);
+}
+
 # Keep DisplaySizeData to prevent the contructor hollowing.
 # Constructor hollowing is a code optimization performed by tools like ProGuard or R8
 # where the internal logic of a constructor is removed because the optimizer determines that

@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="menu_key_game_spoofing" translatable="false">game_spoofing</string>
     <string name="menu_key_play_integrity_fix" translatable="false">play_integrity_fix</string>
     <string name="menu_key_tricky_store" translatable="false">tricky_store</string>
     <string name="auto_select">Auto-select</string>
@@ -73,4 +74,33 @@
     <string name="ts_verification_leaf_count">%1$d leaf</string>
     <string name="ts_verification_mode">Verification mode</string>
     <string name="ts_verification_mode_auto">Auto</string>
+    <string name="game_spoofing_title">Game spoofing</string>
+    <string name="game_spoofing_summary">Spoof device properties</string>
+    <string name="spoof_choice_select">Select</string>
+    <string name="gs_disabled">Disabled</string>
+    <string name="gs_configured_count">%d games configured</string>
+    <string name="gs_add_app">Add game</string>
+    <string name="gs_configured_apps">Configured games</string>
+    <string name="gs_no_apps">No games configured</string>
+    <string name="gs_no_apps_summary">Tap \"Add game\" to get started</string>
+    <string name="gs_no_matching_apps">No matching apps</string>
+    <string name="gs_select_app">Select app</string>
+    <string name="gs_select_profile">Select device profile</string>
+    <string name="gs_profile_custom">Custom</string>
+    <string name="gs_profile_custom_ellipsis">Custom…</string>
+    <string name="gs_edit_props_short">Edit</string>
+    <string name="gs_profile_short">Profile</string>
+    <string name="gs_remove">Remove</string>
+    <string name="gs_remove_title">Remove game?</string>
+    <string name="gs_remove_message">Remove %s from game spoofing?</string>
+    <string name="gs_edit_app">Edit %s</string>
+    <string name="gs_edit_hint">Pick field names such as MODEL, MANUFACTURER, BRAND or DEVICE. Empty rows are ignored.</string>
+    <string name="gs_key">Field</string>
+    <string name="gs_value">Value</string>
+    <string name="gs_invalid_value">%s has an invalid value</string>
+    <string name="gs_add_property">Add field</string>
+    <string name="gs_invalid_key">%s isn\'t a supported field. Pick one from the list or remove the row.</string>
+    <string name="gs_duplicate_key">Each field can only be set once</string>
+    <string name="gs_save">Save</string>
+    <string name="gs_footer_body">The selected game sees the chosen device identity in its Build fields. Games are restarted when their configuration changes. Some games use this to unlock higher frame rates or graphics settings.</string>
 </resources>

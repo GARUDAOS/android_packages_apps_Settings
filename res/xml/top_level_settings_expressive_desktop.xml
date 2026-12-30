@@ -209,6 +209,15 @@
             settings:highlightableMenuKey="@string/menu_key_tricky_store"/>
 
         <com.android.settings.widget.HomepagePreference
+            android:fragment="com.crdroid.settings.fragments.misc.GameSpoofing"
+            android:icon="@drawable/ic_swap_horiz"
+            android:key="top_level_game_spoofing"
+            android:order="-22"
+            android:title="@string/game_spoofing_title"
+            android:summary="@string/game_spoofing_summary"
+            settings:highlightableMenuKey="@string/menu_key_game_spoofing"/>
+
+        <com.android.settings.widget.HomepagePreference
             android:fragment="com.android.settings.location.LocationSettings"
             android:icon="@drawable/ic_homepage_location"
             android:key="top_level_location"
